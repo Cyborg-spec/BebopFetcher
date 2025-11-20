@@ -35,7 +35,7 @@ async fn main() {
                 println!("Calldata (первые 50 символов): {:.50}...", quote.tx.data);
             },
             None => {
-                println!("⏳ Квота для пары USDC->WETH еще не получена...");
+                println!("Квота для пары USDC->WETH еще не получена");
             }
         }
     }
