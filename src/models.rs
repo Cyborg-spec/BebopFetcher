@@ -41,8 +41,6 @@ pub struct TokenInfo {
     pub decimals: u8,
     pub price_usd: f64,
     pub symbol: String,
-
-    // Extra fields seen in Arbitrum response
     pub minimum_amount: Option<String>,
     pub price: Option<f64>,
     pub price_before_fee: Option<f64>,
